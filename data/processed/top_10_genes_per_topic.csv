@@ -1,0 +1,101 @@
+topic,gene,n_records,n_unique_rsids,n_unique_pmids,mean_gi,max_gi
+Cardiovascular Health and Lipid Metabolism,NOS3,4505,73,1226,1.0,1.0
+Cardiovascular Health and Lipid Metabolism,FTO,4198,287,1164,0.84638,0.84638
+Cardiovascular Health and Lipid Metabolism,PNPLA3,3088,36,1011,0.83893,0.83893
+Cardiovascular Health and Lipid Metabolism,MTHFR,4633,83,2154,0.80747,0.80747
+Cardiovascular Health and Lipid Metabolism,APOE,4479,104,1207,0.76281,0.76281
+Cardiovascular Health and Lipid Metabolism,POLR1C,4327,289,1125,0.70146,0.70146
+Cardiovascular Health and Lipid Metabolism,TCF7L2,2729,122,943,0.69546,0.69546
+Cardiovascular Health and Lipid Metabolism,VEGFA,3404,142,850,0.60444,0.60444
+Cardiovascular Health and Lipid Metabolism,AGT,2749,93,821,0.59079,0.59079
+Cardiovascular Health and Lipid Metabolism,PPARG,2421,162,806,0.57316,0.57316
+Diabetes Mellitus Type II and Metabolic Syndrome,FTO,4589,288,1162,1.0,1.0
+Diabetes Mellitus Type II and Metabolic Syndrome,PPARG,3380,190,901,0.84881,0.84881
+Diabetes Mellitus Type II and Metabolic Syndrome,TCF7L2,3804,117,956,0.84726,0.84726
+Diabetes Mellitus Type II and Metabolic Syndrome,PNPLA3,2195,34,885,0.76162,0.76162
+Diabetes Mellitus Type II and Metabolic Syndrome,ADIPOQ,4771,75,657,0.67467,0.67467
+Diabetes Mellitus Type II and Metabolic Syndrome,APOE,3448,96,983,0.59909,0.59909
+Diabetes Mellitus Type II and Metabolic Syndrome,KCNJ11,2211,112,594,0.55561,0.55561
+Diabetes Mellitus Type II and Metabolic Syndrome,MTHFR,3330,69,1629,0.5473,0.5473
+Diabetes Mellitus Type II and Metabolic Syndrome,LEPR,3215,242,511,0.48595,0.48595
+Diabetes Mellitus Type II and Metabolic Syndrome,GCKR,1697,38,539,0.46686000000000005,0.46686
+Diet-induced Oxidative Stress,TNF,3445,75,1801,1.0,1.0
+Diet-induced Oxidative Stress,NOS3,2284,60,969,0.6236,0.6236
+Diet-induced Oxidative Stress,SOD1,2764,93,903,0.55315,0.55315
+Diet-induced Oxidative Stress,GSTP1,1517,25,755,0.49156,0.49156
+Diet-induced Oxidative Stress,LTA,1168,53,554,0.28159,0.28159
+Diet-induced Oxidative Stress,SOD2,1174,79,408,0.26066,0.26066
+Diet-induced Oxidative Stress,CRP,1062,37,348,0.23377,0.23377
+Diet-induced Oxidative Stress,GPX1,724,14,275,0.18369,0.18369
+Diet-induced Oxidative Stress,CAT,985,57,255,0.15956,0.15956
+Diet-induced Oxidative Stress,AGER,593,28,236,0.14701,0.14701
+Eating Behavior and Taste Sensation,G6PD,1889,138,325,1.0,1.0
+Eating Behavior and Taste Sensation,FTO,1102,80,383,0.41459,0.41459
+Eating Behavior and Taste Sensation,ADH1B,319,25,210,0.38303,0.38303
+Eating Behavior and Taste Sensation,TAS2R38,773,4,110,0.36564,0.36564
+Eating Behavior and Taste Sensation,MTHFR,1273,24,649,0.3319,0.3319
+Eating Behavior and Taste Sensation,ALDH2,301,18,230,0.31464,0.31464
+Eating Behavior and Taste Sensation,SLC2A9,485,160,115,0.21662,0.21662
+Eating Behavior and Taste Sensation,TCF7L2,564,33,237,0.19897,0.19897
+Eating Behavior and Taste Sensation,GCK,306,86,127,0.15751,0.15751
+Eating Behavior and Taste Sensation,CA6,200,21,45,0.15132,0.15132
+Food Allergies,KIT,679,36,322,1.0,1.0
+Food Allergies,TNF,851,37,480,0.87005,0.87005
+Food Allergies,IL4,473,31,214,0.75849,0.75849
+Food Allergies,IL13,447,25,187,0.74486,0.74486
+Food Allergies,IL19,759,37,321,0.7226899999999999,0.72269
+Food Allergies,IL4R,437,59,171,0.70873,0.70873
+Food Allergies,IL10,690,27,308,0.69698,0.69698
+Food Allergies,IL6,552,49,345,0.61341,0.61341
+Food Allergies,TSLP,204,17,60,0.55417,0.55417
+Food Allergies,PTPN22,346,24,216,0.44638000000000005,0.44638
+Food Intolerances,PALB2,914,324,136,1.0,1.0
+Food Intolerances,MCM6,274,20,92,0.64104,0.64104
+Food Intolerances,HBG1,74,17,52,0.45725,0.45725
+Food Intolerances,PKLR,135,60,49,0.44156,0.44156
+Food Intolerances,CACNA1A,183,30,91,0.43137,0.43137
+Food Intolerances,BCL11A,170,25,62,0.4289,0.4289
+Food Intolerances,HBG2,60,11,51,0.42284,0.42284
+Food Intolerances,FANCA,451,130,62,0.41851,0.41851
+Food Intolerances,HBB,225,72,113,0.4126,0.4126
+Food Intolerances,BRIP1,300,103,63,0.4105,0.4105
+General Nutrition,FTO,6806,299,1275,1.0,1.0
+General Nutrition,MTHFR,5515,116,2214,0.8425500000000001,0.84255
+General Nutrition,VDR,7137,186,977,0.78441,0.78441
+General Nutrition,TCF7L2,4117,133,1006,0.78061,0.78061
+General Nutrition,HFE,2152,49,1187,0.74368,0.74368
+General Nutrition,PNPLA3,2489,34,899,0.65336,0.65336
+General Nutrition,PPARG,2839,174,820,0.58452,0.58452
+General Nutrition,ADIPOQ,4898,75,660,0.56603,0.56603
+General Nutrition,KCNJ11,2097,111,614,0.49355,0.49355
+General Nutrition,GCKR,1862,40,579,0.44768,0.44768
+"Obesity, Weight Control and Compulsive Eating",FTO,6740,287,1237,1.0,1.0
+"Obesity, Weight Control and Compulsive Eating",TCF7L2,3179,120,923,0.69794,0.69794
+"Obesity, Weight Control and Compulsive Eating",PPARG,2259,163,708,0.46277,0.46277
+"Obesity, Weight Control and Compulsive Eating",LEPR,3495,240,505,0.4192,0.4192
+"Obesity, Weight Control and Compulsive Eating",KCNJ11,1289,93,494,0.33946,0.33946
+"Obesity, Weight Control and Compulsive Eating",LEPROT,1875,46,406,0.33943,0.33943
+"Obesity, Weight Control and Compulsive Eating",ADIPOQ,2639,68,483,0.32189,0.32189
+"Obesity, Weight Control and Compulsive Eating",MTHFR,2732,60,1311,0.31407,0.31407
+"Obesity, Weight Control and Compulsive Eating",SLC30A8,895,46,388,0.29874,0.29874
+"Obesity, Weight Control and Compulsive Eating",CDKAL1,1234,124,377,0.28582,0.28582
+Vitamin and Micronutrients Metabolism and Deficiency-Related Diseases,VDR,5680,185,922,1.0,1.0
+Vitamin and Micronutrients Metabolism and Deficiency-Related Diseases,MTHFR,4089,105,1622,0.64677,0.64677
+Vitamin and Micronutrients Metabolism and Deficiency-Related Diseases,GSTP1,1249,25,711,0.61616,0.61616
+Vitamin and Micronutrients Metabolism and Deficiency-Related Diseases,GC,2645,76,476,0.55739,0.55739
+Vitamin and Micronutrients Metabolism and Deficiency-Related Diseases,CYP2R1,1278,25,289,0.36148,0.36148
+Vitamin and Micronutrients Metabolism and Deficiency-Related Diseases,NADSYN1,727,37,205,0.23678,0.23678
+Vitamin and Micronutrients Metabolism and Deficiency-Related Diseases,ATP7B,1221,329,239,0.21697,0.21697
+Vitamin and Micronutrients Metabolism and Deficiency-Related Diseases,VKORC1,645,40,276,0.19405,0.19405
+Vitamin and Micronutrients Metabolism and Deficiency-Related Diseases,G6PD,918,119,249,0.18302,0.18302
+Vitamin and Micronutrients Metabolism and Deficiency-Related Diseases,CYP24A1,1641,115,168,0.17441,0.17441
+Xenobiotics Metabolism,PNPLA3,2087,32,997,1.0,1.0
+Xenobiotics Metabolism,GSTP1,1616,27,765,0.62055,0.62055
+Xenobiotics Metabolism,CYP1A1,1323,46,453,0.37899,0.37899
+Xenobiotics Metabolism,TM6SF2,681,8,359,0.36506,0.36506
+Xenobiotics Metabolism,ZSCAN25,956,87,390,0.3132,0.3132
+Xenobiotics Metabolism,CYP1B1,2141,124,356,0.297,0.297
+Xenobiotics Metabolism,CYP3A4,1126,89,354,0.27326,0.27326
+Xenobiotics Metabolism,CYP2B6,2296,173,358,0.26765,0.26765
+Xenobiotics Metabolism,CYP3A5,760,55,336,0.26751,0.26751
+Xenobiotics Metabolism,CYP2C19,1847,186,346,0.26348,0.26348
